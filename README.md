@@ -42,7 +42,7 @@ https://drive.google.com/file/d/1epaonNmakRvDarPCZqRR_zsREpfnuXdP/view?usp=shari
 !!IMPORTANT!!
 If you don't have a folder named Sol-Addons, you'll need to create one.
 
-Download the Jupiter variants you want and place them in the Sol-Addons folder.
+Download the Saturn variants you want and place them in the Sol-Addons folder.
 > GameData
   |
   Sol-Addons
