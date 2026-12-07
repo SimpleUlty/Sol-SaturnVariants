@@ -9,32 +9,32 @@ Important, some saturn textures are ranging from 4k-16k
 # Download
 
 <details>
-<summary>Saturn_September_1979_Pioneer_11</summary>
+<summary>Saturn_September_1979_Pioneer_11_16K</summary>
 https://drive.google.com/file/d/1VhHuoLzpymoMaVD4v7HBDx4TutmzpjpC/view?usp=sharing
 </details>
 
 <details>
-<summary>Saturn_November_1980_Voyager_1</summary>
+<summary>Saturn_November_1980_Voyager_1_4K</summary>
 https://drive.google.com/file/d/1GmBPutDRXlFdR8sThPMYgCbvMiPCKfZ6/view?usp=sharing
 </details>
 
 <details>
-<summary>Saturn_August_1981_Voyager_2</summary>
+<summary>Saturn_August_1981_Voyager_2_4K</summary>
 https://drive.google.com/file/d/1JVvv_JpTDr1gW6ujX6-5VPSKOltBI7yT/view?usp=sharing
 </details>
 
 <details>
-<summary>Saturn_July_2008_Cassini</summary>
+<summary>Saturn_July_2008_Cassini_16K</summary>
 https://drive.google.com/file/d/1fvirW0NxwbMucIBo56I7VV-aiO-nxxav/view?usp=sharing
 </details>
 
 <details>
-<summary>Saturn_February_2011_Cassini</summary>
+<summary>Saturn_February_2011_Cassini_4K</summary>
 https://drive.google.com/file/d/1gSlsyMF1RR-tP6YU0hlW85URjMGelj2i/view?usp=sharing
 </details>
 
 <details>
-<summary>Saturn_October_2013_Cassini</summary>
+<summary>Saturn_October_2013_Cassini_16K</summary>
 https://drive.google.com/file/d/1epaonNmakRvDarPCZqRR_zsREpfnuXdP/view?usp=sharing
 </details>
 
